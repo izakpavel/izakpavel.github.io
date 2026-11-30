@@ -1,14 +1,14 @@
 ---
 layout: post
 title: "Growing a pixel tree in SwiftUI"
-date: 2026-12-01
+date: 2026-11-30
 author: Pavel Zak
 categories: development
 tags:	SwiftUI Canvas Animatable PixelArt Animations weekful
 cover:  "/assets/posts/18_cover.jpg"
 ---
 
-Today I have released [Weekful][AppStore], an app that shows your life in weeks. Its mascot is a pixel-art tree that has grown exactly as far as your life has: a sprout when you are a kid, an old crooked tree at the end.
+I am releasing [Weekful][AppStore], an app that shows your life in weeks. Its mascot is a pixel-art tree that has grown exactly as far as your life has: a sprout when you are a kid, an old crooked tree at the end.
 
 <center>
 <video autoplay="" muted="" loop="" playsinline="" controls="controls" width="100%">
